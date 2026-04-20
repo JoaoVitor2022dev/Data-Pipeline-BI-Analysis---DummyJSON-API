@@ -1,0 +1,16 @@
+# ambiente virtual
+venv/
+Lib/
+Include/
+Scripts/
+test.py
+
+# arquivos sensíveis
+.env
+
+# cache
+__pycache__/
+*.pyc
+
+# configs
+pyvenv.cfg
